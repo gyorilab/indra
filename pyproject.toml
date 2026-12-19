@@ -76,7 +76,7 @@ sbml = ["python-libsbml"]
 # Tools and analysis
 machine = ["pytz", "tzlocal", "tweepy", "pyyaml>=5.1.0", "click"]
 explanation = ["kappy==4.1.2", "paths-graph"]
-grounding = ["adeft", "gilda>1.0.0"]
+grounding = ["adeft<0.14", "gilda>1.0.0"]
 # AWS interface and database
 aws = ["boto3", "reportlab"]
 # Utilities
