@@ -11,7 +11,7 @@
     },
     "trips": {
         "name": "TRIPS/DRUM",
-        "link": "http://trips.ihmc.us/parser/cgi/drum",
+        "link": "https://trips.ihmc.us/parser/",
         "type": "reader",
         "domain": "biology",
         "default_style": {
@@ -61,7 +61,7 @@
     },
     "rlimsp": {
         "name": "RLIMS-P",
-        "link": "https://research.bioinformatics.udel.edu/rlimsp",
+        "link": "https://research.bioinformatics.udel.edu/itextmine/integrate",
         "type": "reader",
         "domain": "biology",
         "default_style": {
@@ -91,7 +91,7 @@
     },
     "biopax": {
         "name": "BioPax",
-        "link": "http://www.biopax.org/",
+        "link": "https://www.biopax.org/",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -101,7 +101,7 @@
     },
     "pc": {
         "name": "PathwayCommons",
-        "link": "http://pathwaycommons.org/",
+        "link": "https://pathwaycommons.org/",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -111,7 +111,7 @@
     },
     "phosphosite": {
         "name": "Phosphosite Plus",
-        "link": "https://www.phosphosite.org/homeAction.action",
+        "link": "https://www.phosphosite.org/",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -121,7 +121,7 @@
     },
     "cbn": {
         "name": "Causal Bionet",
-        "link": "http://causalbionet.com/",
+        "link": "https://github.com/pybel/cbn-bel",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -171,7 +171,7 @@
     },
     "hprd": {
         "name": "HPRD",
-        "link": "http://www.hprd.org",
+        "link": "https://doi.org/10.1093/nar/gkn892",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -191,7 +191,7 @@
     },
     "phosphoelm": {
         "name": "Phospho.ELM",
-        "link": "http://phospho.elm.eu.org/",
+        "link": "https://doi.org/10.1093/nar/gkq1104",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -201,7 +201,7 @@
     },
     "virhostnet": {
         "name": "VirHostNet",
-        "link": "http://virhostnet.prabi.fr/",
+        "link": "https://doi.org/10.1093/nar/gkn794",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -211,7 +211,7 @@
     },
     "ctd": {
         "name": "CTD",
-        "link": "http://ctdbase.org",
+        "link": "https://ctdbase.org",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -221,7 +221,7 @@
     },
     "drugbank": {
         "name": "DrugBank",
-        "link": "https://www.drugbank.ca/",
+        "link": "https://go.drugbank.com/",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -311,7 +311,7 @@
     },
     "ubibrowser": {
         "name": "UbiBrowser",
-        "link": "http://ubibrowser.ncpsb.org.cn/",
+        "link": "http://ubibrowser.bio-it.cn/ubibrowser_v30/",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -321,7 +321,7 @@
     },
     "acsn": {
         "name": "ACSN",
-        "link": "https://acsn.curie.fr/ACSN2/ACSN2.html",
+        "link": "https://doi.org/10.1038/oncsis.2015.19",
         "type": "database",
         "domain": "biology",
         "default_style": {
@@ -331,7 +331,7 @@
     },
     "wormbase": {
         "name": "WormBase",
-        "link": "http://wormbase.org/",
+        "link": "https://wormbase.org/",
         "type": "database",
         "domain": "biology",
         "default_style": {

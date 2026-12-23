@@ -1,9 +1,9 @@
-"""A client to the Biolookup web service available at http://biolookup.io/."""
+"""A client to the Biolookup web service"""
 
 from typing import Dict
 import requests
 
-URL = 'http://biolookup.io/api/lookup/'
+URL = 'http://bionames-lb-90245241d6d9c6ac.elb.us-east-1.amazonaws.com/api/lookup/'
 
 def lookup_curie(curie: str) -> Dict:
     """Look up a CURIE in the Biolookup web service.
